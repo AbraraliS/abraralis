@@ -28,7 +28,7 @@ If Kozu is useful to you, a star helps other people find it. Bug reports and pul
 
 ## Criza Labs
 
-I co-founded [Criza Labs](https://criza.dev) with AkbarAli N., and lead the studio and build its products.
+I co-founded [Criza Labs](https://criza.dev), a software studio, and lead it.
 
 ## Say hello
 
