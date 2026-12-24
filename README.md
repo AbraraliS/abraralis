@@ -32,4 +32,4 @@ I co-founded [Criza Labs](https://criza.dev) with AkbarAli N., and lead the stud
 
 ## Say hello
 
-[Email](mailto:abrar@criza.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abraralis/) &nbsp;·&nbsp; [X](https://x.com/abraralizs) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@abraralis7) &nbsp;·&nbsp; [Portfolio](https://abrarali.vercel.app)
+[Email](mailto:abrar@criza.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abraralis/) &nbsp;·&nbsp; [X](https://x.com/abraralizs) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/abraralizs/) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@abraralis7) &nbsp;·&nbsp; [Portfolio](https://abrarali.vercel.app)
